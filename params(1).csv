@@ -1,0 +1,15 @@
+﻿param,value,unit,description,excel_cell
+capacity_per_day,1000.0,건/일,센터 1곳 하루 처리 용량 (기본),수익성_가정 B36
+capacity_low,740.508806262231,건/일,용량 민감도 하한,수익성_가정 B35
+capacity_high,1562.5,건/일,용량 민감도 상한,수익성_가정 B34
+ext_ppc_capacity_share,0.5,비율,연구 범위 밖 인접 PPC 용량 중 연구 범위에 쓰는 비율,수익성_가정 B37
+fixed_cost_per_day,1783911.11111111,원/일,신규 센터 하루 고정비,수익성_가정 B31
+rent_per_month,12384000.0,원/월,임대료,수익성_가정 B21
+labor_per_month,37800000.0,원/월,인건비,수익성_가정 B26
+equipment_per_month,3333333.33333333,원/월,설비비(설치비),수익성_가정 B29
+delivery_base,3300.0,원/건,건당 기본 배송비,수익성_가정 B12
+delivery_per_km,500.0,원/km,1km당 추가 배송비,수익성_가정 B38
+order_value,36875.0,원/건,객단가,수익성_가정 B7
+orders_per_month,4.2869,회/월,이용 가구 월 주문 횟수,수익성_가정 B6
+margin_low,1843.75,원/건,"주문당 공헌이익(기본, 배송비 차감 후)",수익성_가정 B10
+margin_high,4793.75,원/건,"주문당 공헌이익(낙관, 배송비 차감 후)",수익성_가정 B11
